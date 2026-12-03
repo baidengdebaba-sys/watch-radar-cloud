@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:07:26.981378+00:00",
+  "generated_at": "2026-12-03T12:44:51.185484+00:00",
   "runner": "github-actions-home-exit-targeted",
   "goofish_status": "blocked_or_expired",
   "items": [],
@@ -15,7 +15,7 @@
       "condition_label": "中古（使用感少）",
       "condition_rank": null,
       "source_url": "https://komehyo.jp/kaitori/watch/",
-      "observed_at": "2026-12-02T08:06:10.840802+00:00"
+      "observed_at": "2026-12-03T12:43:31.493098+00:00"
     },
     {
       "source": "QUARK",
@@ -23,25 +23,12 @@
       "variant": "黑 蓝",
       "label": "126610LN",
       "new_price": null,
-      "used_price": 1030000,
+      "used_price": 2400000,
       "quote_type": "public_buyback",
       "condition_label": "中古",
       "condition_rank": null,
       "source_url": "https://www.909.co.jp/rolex_buy.html",
-      "observed_at": "2026-12-02T08:06:14.192001+00:00"
-    },
-    {
-      "source": "QUARK",
-      "ref": "126610LN",
-      "variant": "银",
-      "label": "126610LN",
-      "new_price": null,
-      "used_price": 750000,
-      "quote_type": "public_buyback",
-      "condition_label": "中古",
-      "condition_rank": null,
-      "source_url": "https://www.909.co.jp/rolex_buy.html",
-      "observed_at": "2026-12-02T08:06:14.192079+00:00"
+      "observed_at": "2026-12-03T12:43:34.560628+00:00"
     },
     {
       "source": "QUARK",
@@ -49,12 +36,38 @@
       "variant": "黑 蓝",
       "label": "126710BLNR",
       "new_price": null,
-      "used_price": 2050000,
+      "used_price": 2600000,
       "quote_type": "public_buyback",
       "condition_label": "中古",
       "condition_rank": null,
       "source_url": "https://www.909.co.jp/rolex_buy.html",
-      "observed_at": "2026-12-02T08:06:14.192141+00:00"
+      "observed_at": "2026-12-03T12:43:34.560775+00:00"
+    },
+    {
+      "source": "QUARK",
+      "ref": "126710BLNR",
+      "variant": "银",
+      "label": "126710BLNR",
+      "new_price": null,
+      "used_price": 2700000,
+      "quote_type": "public_buyback",
+      "condition_label": "中古",
+      "condition_rank": null,
+      "source_url": "https://www.909.co.jp/rolex_buy.html",
+      "observed_at": "2026-12-03T12:43:34.560909+00:00"
+    },
+    {
+      "source": "QUARK",
+      "ref": "124060",
+      "variant": "银",
+      "label": "124060",
+      "new_price": null,
+      "used_price": 2700000,
+      "quote_type": "public_buyback",
+      "condition_label": "中古",
+      "condition_rank": null,
+      "source_url": "https://www.909.co.jp/rolex_buy.html",
+      "observed_at": "2026-12-03T12:43:34.561026+00:00"
     },
     {
       "source": "大黒屋",
@@ -67,7 +80,7 @@
       "condition_label": "中古",
       "condition_rank": null,
       "source_url": "https://kaitori.e-daikoku.com/brand/shop/ikebukuro-higashiguchi/",
-      "observed_at": "2026-12-02T08:06:20.882998+00:00"
+      "observed_at": "2026-12-03T12:43:38.637133+00:00"
     },
     {
       "source": "大黒屋",
@@ -80,7 +93,7 @@
       "condition_label": "中古",
       "condition_rank": null,
       "source_url": "https://kaitori.e-daikoku.com/brand/shop/ikebukuro-higashiguchi/",
-      "observed_at": "2026-12-02T08:06:20.883106+00:00"
+      "observed_at": "2026-12-03T12:43:38.637332+00:00"
     },
     {
       "source": "RASIN",
@@ -93,7 +106,7 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/rolex_price/",
-      "observed_at": "2026-12-02T08:06:24.338521+00:00"
+      "observed_at": "2026-12-03T12:43:42.011257+00:00"
     },
     {
       "source": "RASIN",
@@ -106,7 +119,7 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/rolex_price/",
-      "observed_at": "2026-12-02T08:06:24.338608+00:00"
+      "observed_at": "2026-12-03T12:43:42.011435+00:00"
     },
     {
       "source": "RASIN",
@@ -119,7 +132,7 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/rolex_price/",
-      "observed_at": "2026-12-02T08:06:24.338690+00:00"
+      "observed_at": "2026-12-03T12:43:42.011609+00:00"
     },
     {
       "source": "RASIN",
@@ -132,7 +145,7 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/rolex_price/",
-      "observed_at": "2026-12-02T08:06:24.338762+00:00"
+      "observed_at": "2026-12-03T12:43:42.011769+00:00"
     },
     {
       "source": "RASIN",
@@ -145,7 +158,7 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/rolex_price/",
-      "observed_at": "2026-12-02T08:06:24.338836+00:00"
+      "observed_at": "2026-12-03T12:43:42.011930+00:00"
     },
     {
       "source": "RASIN",
@@ -158,7 +171,7 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/rolex_price/",
-      "observed_at": "2026-12-02T08:06:24.338900+00:00"
+      "observed_at": "2026-12-03T12:43:42.012077+00:00"
     },
     {
       "source": "RASIN",
@@ -171,7 +184,7 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/rolex_price/",
-      "observed_at": "2026-12-02T08:06:24.339033+00:00"
+      "observed_at": "2026-12-03T12:43:42.012371+00:00"
     },
     {
       "source": "RASIN",
@@ -184,7 +197,7 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/audemarspiguet_price/",
-      "observed_at": "2026-12-02T08:06:26.404715+00:00"
+      "observed_at": "2026-12-03T12:43:44.211725+00:00"
     },
     {
       "source": "RASIN",
@@ -197,7 +210,7 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/audemarspiguet_price/",
-      "observed_at": "2026-12-02T08:06:26.404857+00:00"
+      "observed_at": "2026-12-03T12:43:44.212310+00:00"
     },
     {
       "source": "RASIN",
@@ -210,7 +223,7 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/audemarspiguet_price/",
-      "observed_at": "2026-12-02T08:06:26.404928+00:00"
+      "observed_at": "2026-12-03T12:43:44.212606+00:00"
     },
     {
       "source": "RASIN",
@@ -223,7 +236,7 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/omega_price/",
-      "observed_at": "2026-12-02T08:06:32.054904+00:00"
+      "observed_at": "2026-12-03T12:43:49.012494+00:00"
     },
     {
       "source": "なんぼや",
@@ -236,7 +249,7 @@
       "condition_label": "中古品（同社条件準拠）",
       "condition_rank": null,
       "source_url": "https://nanboya.com/tokei-kaitori/rolex/",
-      "observed_at": "2026-12-02T08:06:33.565000+00:00"
+      "observed_at": "2026-12-03T12:43:50.786986+00:00"
     },
     {
       "source": "なんぼや",
@@ -249,7 +262,7 @@
       "condition_label": "中古品（同社条件準拠）",
       "condition_rank": null,
       "source_url": "https://nanboya.com/tokei-kaitori/rolex/",
-      "observed_at": "2026-12-02T08:06:33.565116+00:00"
+      "observed_at": "2026-12-03T12:43:50.787232+00:00"
     },
     {
       "source": "なんぼや",
@@ -262,7 +275,7 @@
       "condition_label": "中古品（同社条件準拠）",
       "condition_rank": null,
       "source_url": "https://nanboya.com/tokei-kaitori/rolex/",
-      "observed_at": "2026-12-02T08:06:33.565174+00:00"
+      "observed_at": "2026-12-03T12:43:50.787355+00:00"
     },
     {
       "source": "なんぼや",
@@ -275,7 +288,7 @@
       "condition_label": "中古品（同社条件準拠）",
       "condition_rank": null,
       "source_url": "https://nanboya.com/tokei-kaitori/rolex/",
-      "observed_at": "2026-12-02T08:06:33.565288+00:00"
+      "observed_at": "2026-12-03T12:43:50.787642+00:00"
     },
     {
       "source": "ブラリバ",
@@ -288,7 +301,7 @@
       "condition_label": "実績ランクB",
       "condition_rank": "B",
       "source_url": "https://brandrevalue.com/cat/watch/purchase-watch/rolex",
-      "observed_at": "2026-12-02T08:06:41.326367+00:00"
+      "observed_at": "2026-12-03T12:43:59.449993+00:00"
     },
     {
       "source": "ブラリバ",
@@ -301,7 +314,7 @@
       "condition_label": "実績ランクB",
       "condition_rank": "B",
       "source_url": "https://brandrevalue.com/cat/watch/purchase-watch/rolex",
-      "observed_at": "2026-12-02T08:06:41.326451+00:00"
+      "observed_at": "2026-12-03T12:43:59.450214+00:00"
     },
     {
       "source": "ブラリバ",
@@ -314,7 +327,7 @@
       "condition_label": "実績ランクB",
       "condition_rank": "B",
       "source_url": "https://brandrevalue.com/cat/watch/purchase-watch/rolex",
-      "observed_at": "2026-12-02T08:06:41.326503+00:00"
+      "observed_at": "2026-12-03T12:43:59.450381+00:00"
     },
     {
       "source": "ブラリバ",
@@ -327,7 +340,7 @@
       "condition_label": "実績ランクB",
       "condition_rank": "B",
       "source_url": "https://brandrevalue.com/cat/watch/purchase-watch/rolex",
-      "observed_at": "2026-12-02T08:06:41.326564+00:00"
+      "observed_at": "2026-12-03T12:43:59.450578+00:00"
     },
     {
       "source": "ブラリバ",
@@ -340,7 +353,7 @@
       "condition_label": "実績ランクB",
       "condition_rank": "B",
       "source_url": "https://brandrevalue.com/cat/watch/purchase-watch/rolex",
-      "observed_at": "2026-12-02T08:06:41.326647+00:00"
+      "observed_at": "2026-12-03T12:43:59.450877+00:00"
     },
     {
       "source": "ブラリバ",
@@ -353,7 +366,7 @@
       "condition_label": "実績ランクA",
       "condition_rank": "A",
       "source_url": "https://brandrevalue.com/cat/watch/purchase-watch/rolex",
-      "observed_at": "2026-12-02T08:06:41.326699+00:00"
+      "observed_at": "2026-12-03T12:43:59.451055+00:00"
     },
     {
       "source": "ブラリバ",
@@ -366,7 +379,7 @@
       "condition_label": "実績ランクB",
       "condition_rank": "B",
       "source_url": "https://brandrevalue.com/cat/watch/patek-philippe",
-      "observed_at": "2026-12-02T08:06:44.408158+00:00"
+      "observed_at": "2026-12-03T12:44:02.711580+00:00"
     },
     {
       "source": "ブラリバ",
@@ -379,7 +392,7 @@
       "condition_label": "実績ランクB",
       "condition_rank": "B",
       "source_url": "https://brandrevalue.com/cat/watch/patek-philippe",
-      "observed_at": "2026-12-02T08:06:44.408236+00:00"
+      "observed_at": "2026-12-03T12:44:02.711809+00:00"
     },
     {
       "source": "ブラリバ",
@@ -392,7 +405,7 @@
       "condition_label": "実績ランクB",
       "condition_rank": "B",
       "source_url": "https://brandrevalue.com/cat/watch/patek-philippe",
-      "observed_at": "2026-12-02T08:06:44.408298+00:00"
+      "observed_at": "2026-12-03T12:44:02.712062+00:00"
     },
     {
       "source": "ブラリバ",
@@ -405,7 +418,7 @@
       "condition_label": "実績ランクB",
       "condition_rank": "B",
       "source_url": "https://brandrevalue.com/cat/watch/omega",
-      "observed_at": "2026-12-02T08:06:45.811983+00:00"
+      "observed_at": "2026-12-03T12:44:04.032280+00:00"
     },
     {
       "source": "WATCHNIAN",
@@ -418,7 +431,7 @@
       "condition_label": "中古",
       "condition_rank": null,
       "source_url": "https://watchnian.com/buy/categories/item_watch/brand_rolex/",
-      "observed_at": "2026-12-02T08:06:52.676626+00:00"
+      "observed_at": "2026-12-03T12:44:09.692027+00:00"
     },
     {
       "source": "WATCHNIAN",
@@ -431,7 +444,7 @@
       "condition_label": "中古",
       "condition_rank": null,
       "source_url": "https://watchnian.com/buy/categories/item_watch/brand_rolex/",
-      "observed_at": "2026-12-02T08:06:52.676922+00:00"
+      "observed_at": "2026-12-03T12:44:09.692511+00:00"
     },
     {
       "source": "PREMIER VALUE",
@@ -444,7 +457,7 @@
       "condition_label": "新品/中古（月次相場）",
       "condition_rank": null,
       "source_url": "https://premiervalue.jp/rolex/daytona/ref_126500LN/",
-      "observed_at": "2026-12-02T08:07:00.547091+00:00"
+      "observed_at": "2026-12-03T12:44:17.720433+00:00"
     },
     {
       "source": "PREMIER VALUE",
@@ -457,7 +470,7 @@
       "condition_label": "新品/中古（月次相場）",
       "condition_rank": null,
       "source_url": "https://premiervalue.jp/rolex/daytona/ref_116500LN/",
-      "observed_at": "2026-12-02T08:07:02.439281+00:00"
+      "observed_at": "2026-12-03T12:44:19.817848+00:00"
     },
     {
       "source": "PREMIER VALUE",
@@ -470,7 +483,7 @@
       "condition_label": "新品/中古（月次相場）",
       "condition_rank": null,
       "source_url": "https://premiervalue.jp/rolex/submariner/ref_126610LN/",
-      "observed_at": "2026-12-02T08:07:04.974878+00:00"
+      "observed_at": "2026-12-03T12:44:22.443664+00:00"
     },
     {
       "source": "PREMIER VALUE",
@@ -483,7 +496,7 @@
       "condition_label": "新品/中古（月次相場）",
       "condition_rank": null,
       "source_url": "https://premiervalue.jp/rolex/submariner/ref_126610LV/",
-      "observed_at": "2026-12-02T08:07:07.578499+00:00"
+      "observed_at": "2026-12-03T12:44:25.028521+00:00"
     },
     {
       "source": "PREMIER VALUE",
@@ -496,7 +509,7 @@
       "condition_label": "新品/中古（月次相場）",
       "condition_rank": null,
       "source_url": "https://premiervalue.jp/rolex/submariner/ref_124060/",
-      "observed_at": "2026-12-02T08:07:09.319471+00:00"
+      "observed_at": "2026-12-03T12:44:26.903010+00:00"
     },
     {
       "source": "PREMIER VALUE",
@@ -509,12 +522,12 @@
       "condition_label": "新品/中古（月次相場）",
       "condition_rank": null,
       "source_url": "https://premiervalue.jp/rolex/datejust/ref_126334/",
-      "observed_at": "2026-12-02T08:07:12.992110+00:00"
+      "observed_at": "2026-12-03T12:44:30.743696+00:00"
     }
   ],
   "jp_source_summary": {
     "KOMEHYO": 1,
-    "QUARK": 3,
+    "QUARK": 4,
     "大黒屋": 2,
     "RASIN": 11,
     "なんぼや": 4,
@@ -531,7 +544,7 @@
     "security_verification": false,
     "throttled": false,
     "renewed": false,
-    "checked_at": "2026-12-02T08:07:26.981345+00:00"
+    "checked_at": "2026-12-03T12:44:51.185455+00:00"
   },
   "goofish_scan": {
     "strategy": "board_refs_only",
@@ -611,7 +624,7 @@
     "require_ref_in_title": true,
     "exclude_collection_floor_price": true,
     "send_status": "draft_only_until_channel_connected",
-    "generated_at": "2026-12-02T08:07:27.553801+00:00",
-    "fx_jpy_to_cny": 0.041645
+    "generated_at": "2026-12-03T12:44:51.817103+00:00",
+    "fx_jpy_to_cny": 0.041476
   }
 }
