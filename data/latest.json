@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:46:19.763088+00:00",
+  "generated_at": "2026-12-27T11:18:10.015393+00:00",
   "runner": "github-actions-home-exit-targeted",
   "goofish_status": "blocked_or_expired",
   "items": [],
@@ -15,7 +15,7 @@
       "condition_label": "中古（使用感少）",
       "condition_rank": null,
       "source_url": "https://komehyo.jp/kaitori/watch/",
-      "observed_at": "2026-12-27T01:42:06.948208+00:00"
+      "observed_at": "2026-12-27T11:16:59.317309+00:00"
     },
     {
       "source": "QUARK",
@@ -28,7 +28,7 @@
       "condition_label": "中古",
       "condition_rank": null,
       "source_url": "https://www.909.co.jp/rolex_buy.html",
-      "observed_at": "2026-12-27T01:42:09.369359+00:00"
+      "observed_at": "2026-12-27T11:17:01.903676+00:00"
     },
     {
       "source": "QUARK",
@@ -41,7 +41,7 @@
       "condition_label": "中古",
       "condition_rank": null,
       "source_url": "https://www.909.co.jp/rolex_buy.html",
-      "observed_at": "2026-12-27T01:42:09.369508+00:00"
+      "observed_at": "2026-12-27T11:17:01.903820+00:00"
     },
     {
       "source": "大黒屋",
@@ -54,7 +54,7 @@
       "condition_label": "中古",
       "condition_rank": null,
       "source_url": "https://kaitori.e-daikoku.com/brand/shop/ikebukuro-higashiguchi/",
-      "observed_at": "2026-12-27T01:42:12.923760+00:00"
+      "observed_at": "2026-12-27T11:17:05.847923+00:00"
     },
     {
       "source": "大黒屋",
@@ -67,7 +67,7 @@
       "condition_label": "中古",
       "condition_rank": null,
       "source_url": "https://kaitori.e-daikoku.com/brand/shop/ikebukuro-higashiguchi/",
-      "observed_at": "2026-12-27T01:42:12.924141+00:00"
+      "observed_at": "2026-12-27T11:17:05.848178+00:00"
     },
     {
       "source": "RASIN",
@@ -80,7 +80,7 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/rolex_price/",
-      "observed_at": "2026-12-27T01:42:15.553442+00:00"
+      "observed_at": "2026-12-27T11:17:08.518523+00:00"
     },
     {
       "source": "RASIN",
@@ -93,20 +93,33 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/rolex_price/",
-      "observed_at": "2026-12-27T01:42:15.553632+00:00"
+      "observed_at": "2026-12-27T11:17:08.518656+00:00"
     },
     {
       "source": "RASIN",
       "ref": "126710BLRO",
       "variant": "白 黑",
       "label": "126710BLRO",
-      "new_price": 11000000,
+      "new_price": 10500000,
       "used_price": 1500000,
       "quote_type": "public_buyback",
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/rolex_price/",
-      "observed_at": "2026-12-27T01:42:15.553807+00:00"
+      "observed_at": "2026-12-27T11:17:08.518815+00:00"
+    },
+    {
+      "source": "RASIN",
+      "ref": "116500LN",
+      "variant": "白 黑",
+      "label": "116500LN",
+      "new_price": 10500000,
+      "used_price": 1500000,
+      "quote_type": "public_buyback",
+      "condition_label": "中古（定額買取条件準拠）",
+      "condition_rank": null,
+      "source_url": "https://www.kaitori-ginza.com/teigaku/rolex_price/",
+      "observed_at": "2026-12-27T11:17:08.518941+00:00"
     },
     {
       "source": "RASIN",
@@ -114,25 +127,12 @@
       "variant": "白 黑",
       "label": "116500LN",
       "new_price": 11000000,
-      "used_price": 1500000,
-      "quote_type": "public_buyback",
-      "condition_label": "中古（定額買取条件準拠）",
-      "condition_rank": null,
-      "source_url": "https://www.kaitori-ginza.com/teigaku/rolex_price/",
-      "observed_at": "2026-12-27T01:42:15.553962+00:00"
-    },
-    {
-      "source": "RASIN",
-      "ref": "116500LN",
-      "variant": "白 黑",
-      "label": "116500LN",
-      "new_price": 12500000,
       "used_price": 7200000,
       "quote_type": "public_buyback",
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/rolex_price/",
-      "observed_at": "2026-12-27T01:42:15.554098+00:00"
+      "observed_at": "2026-12-27T11:17:08.519041+00:00"
     },
     {
       "source": "RASIN",
@@ -145,20 +145,20 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/rolex_price/",
-      "observed_at": "2026-12-27T01:42:15.554241+00:00"
+      "observed_at": "2026-12-27T11:17:08.519142+00:00"
     },
     {
       "source": "RASIN",
       "ref": "214270",
       "variant": "白 黑",
       "label": "214270",
-      "new_price": 11000000,
+      "new_price": 10500000,
       "used_price": 1500000,
       "quote_type": "public_buyback",
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/rolex_price/",
-      "observed_at": "2026-12-27T01:42:15.554528+00:00"
+      "observed_at": "2026-12-27T11:17:08.519358+00:00"
     },
     {
       "source": "RASIN",
@@ -171,7 +171,7 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/audemarspiguet_price/",
-      "observed_at": "2026-12-27T01:42:17.606943+00:00"
+      "observed_at": "2026-12-27T11:17:10.405100+00:00"
     },
     {
       "source": "RASIN",
@@ -184,7 +184,7 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/audemarspiguet_price/",
-      "observed_at": "2026-12-27T01:42:17.607237+00:00"
+      "observed_at": "2026-12-27T11:17:10.405313+00:00"
     },
     {
       "source": "RASIN",
@@ -197,7 +197,7 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/audemarspiguet_price/",
-      "observed_at": "2026-12-27T01:42:17.607384+00:00"
+      "observed_at": "2026-12-27T11:17:10.405425+00:00"
     },
     {
       "source": "RASIN",
@@ -210,7 +210,7 @@
       "condition_label": "中古（定額買取条件準拠）",
       "condition_rank": null,
       "source_url": "https://www.kaitori-ginza.com/teigaku/omega_price/",
-      "observed_at": "2026-12-27T01:42:25.252826+00:00"
+      "observed_at": "2026-12-27T11:17:14.995504+00:00"
     },
     {
       "source": "なんぼや",
@@ -223,7 +223,7 @@
       "condition_label": "中古品（同社条件準拠）",
       "condition_rank": null,
       "source_url": "https://nanboya.com/tokei-kaitori/rolex/",
-      "observed_at": "2026-12-27T01:42:27.273031+00:00"
+      "observed_at": "2026-12-27T11:17:16.561884+00:00"
     },
     {
       "source": "なんぼや",
@@ -236,7 +236,7 @@
       "condition_label": "中古品（同社条件準拠）",
       "condition_rank": null,
       "source_url": "https://nanboya.com/tokei-kaitori/rolex/",
-      "observed_at": "2026-12-27T01:42:27.273277+00:00"
+      "observed_at": "2026-12-27T11:17:16.561981+00:00"
     },
     {
       "source": "なんぼや",
@@ -249,7 +249,7 @@
       "condition_label": "中古品（同社条件準拠）",
       "condition_rank": null,
       "source_url": "https://nanboya.com/tokei-kaitori/rolex/",
-      "observed_at": "2026-12-27T01:42:27.273406+00:00"
+      "observed_at": "2026-12-27T11:17:16.562029+00:00"
     },
     {
       "source": "なんぼや",
@@ -262,7 +262,163 @@
       "condition_label": "中古品（同社条件準拠）",
       "condition_rank": null,
       "source_url": "https://nanboya.com/tokei-kaitori/rolex/",
-      "observed_at": "2026-12-27T01:42:27.273712+00:00"
+      "observed_at": "2026-12-27T11:17:16.562130+00:00"
+    },
+    {
+      "source": "ブラリバ",
+      "ref": "126500LN",
+      "variant": "白 黑",
+      "label": "126500LN",
+      "new_price": null,
+      "used_price": 2696500,
+      "quote_type": "actual_buyback",
+      "condition_label": "実績ランクB",
+      "condition_rank": "B",
+      "source_url": "https://brandrevalue.com/cat/watch/purchase-watch/rolex",
+      "observed_at": "2026-12-27T11:17:24.468006+00:00"
+    },
+    {
+      "source": "ブラリバ",
+      "ref": "126500LN",
+      "variant": "白 黑",
+      "label": "126500LN",
+      "new_price": null,
+      "used_price": 1280200,
+      "quote_type": "actual_buyback",
+      "condition_label": "実績ランクB",
+      "condition_rank": "B",
+      "source_url": "https://brandrevalue.com/cat/watch/purchase-watch/rolex",
+      "observed_at": "2026-12-27T11:17:24.468108+00:00"
+    },
+    {
+      "source": "ブラリバ",
+      "ref": "126610LN",
+      "variant": "白 黑",
+      "label": "126610LN",
+      "new_price": null,
+      "used_price": 2594500,
+      "quote_type": "actual_buyback",
+      "condition_label": "実績ランクA",
+      "condition_rank": "A",
+      "source_url": "https://brandrevalue.com/cat/watch/purchase-watch/rolex",
+      "observed_at": "2026-12-27T11:17:24.468212+00:00"
+    },
+    {
+      "source": "ブラリバ",
+      "ref": "126610LN",
+      "variant": "白 黑",
+      "label": "126610LN",
+      "new_price": null,
+      "used_price": 5993500,
+      "quote_type": "actual_buyback",
+      "condition_label": "実績ランクN",
+      "condition_rank": "N",
+      "source_url": "https://brandrevalue.com/cat/watch/purchase-watch/rolex",
+      "observed_at": "2026-12-27T11:17:24.468301+00:00"
+    },
+    {
+      "source": "ブラリバ",
+      "ref": "126710BLNR",
+      "variant": "白 黑",
+      "label": "126710BLNR",
+      "new_price": null,
+      "used_price": 566500,
+      "quote_type": "actual_buyback",
+      "condition_label": "実績ランクB",
+      "condition_rank": "B",
+      "source_url": "https://brandrevalue.com/cat/watch/purchase-watch/rolex",
+      "observed_at": "2026-12-27T11:17:24.468507+00:00"
+    },
+    {
+      "source": "ブラリバ",
+      "ref": "126334",
+      "variant": "白 黑",
+      "label": "126334",
+      "new_price": null,
+      "used_price": 2232000,
+      "quote_type": "actual_buyback",
+      "condition_label": "実績ランクA",
+      "condition_rank": "A",
+      "source_url": "https://brandrevalue.com/cat/watch/purchase-watch/rolex",
+      "observed_at": "2026-12-27T11:17:24.468622+00:00"
+    },
+    {
+      "source": "ブラリバ",
+      "ref": "126334",
+      "variant": "白 黑",
+      "label": "126334",
+      "new_price": null,
+      "used_price": 2073300,
+      "quote_type": "actual_buyback",
+      "condition_label": "実績ランクB",
+      "condition_rank": "B",
+      "source_url": "https://brandrevalue.com/cat/watch/purchase-watch/rolex",
+      "observed_at": "2026-12-27T11:17:24.468715+00:00"
+    },
+    {
+      "source": "ブラリバ",
+      "ref": "26240ST",
+      "variant": "白 黑",
+      "label": "26240ST",
+      "new_price": null,
+      "used_price": 2390600,
+      "quote_type": "actual_buyback",
+      "condition_label": "実績ランクB",
+      "condition_rank": "B",
+      "source_url": "https://brandrevalue.com/cat/watch/audemarspiguet",
+      "observed_at": "2026-12-27T11:17:25.977453+00:00"
+    },
+    {
+      "source": "ブラリバ",
+      "ref": "5711/1A",
+      "variant": "白 绿",
+      "label": "5711/1A",
+      "new_price": null,
+      "used_price": 20000000,
+      "quote_type": "actual_buyback",
+      "condition_label": "実績ランクB",
+      "condition_rank": "B",
+      "source_url": "https://brandrevalue.com/cat/watch/patek-philippe",
+      "observed_at": "2026-12-27T11:17:27.343813+00:00"
+    },
+    {
+      "source": "ブラリバ",
+      "ref": "5712/1A",
+      "variant": "白 绿",
+      "label": "5712/1A",
+      "new_price": null,
+      "used_price": 20000000,
+      "quote_type": "actual_buyback",
+      "condition_label": "実績ランクB",
+      "condition_rank": "B",
+      "source_url": "https://brandrevalue.com/cat/watch/patek-philippe",
+      "observed_at": "2026-12-27T11:17:27.343929+00:00"
+    },
+    {
+      "source": "ブラリバ",
+      "ref": "5167A",
+      "variant": "白 绿",
+      "label": "5167A",
+      "new_price": null,
+      "used_price": 11000000,
+      "quote_type": "actual_buyback",
+      "condition_label": "実績ランクB",
+      "condition_rank": "B",
+      "source_url": "https://brandrevalue.com/cat/watch/patek-philippe",
+      "observed_at": "2026-12-27T11:17:27.344035+00:00"
+    },
+    {
+      "source": "ブラリバ",
+      "ref": "310.30.42.50.01.002",
+      "variant": "白",
+      "label": "310.30.42.50.01.002",
+      "new_price": null,
+      "used_price": 800000,
+      "quote_type": "public_buyback",
+      "condition_label": "参考買取/実績",
+      "condition_rank": null,
+      "source_url": "https://brandrevalue.com/cat/watch/omega",
+      "observed_at": "2026-12-27T11:17:28.589426+00:00"
     },
     {
       "source": "PREMIER VALUE",
@@ -275,7 +431,7 @@
       "condition_label": "新品/中古（月次相場）",
       "condition_rank": null,
       "source_url": "https://premiervalue.jp/rolex/daytona/ref_126500LN/",
-      "observed_at": "2026-12-27T01:45:47.062081+00:00"
+      "observed_at": "2026-12-27T11:17:41.793579+00:00"
     },
     {
       "source": "PREMIER VALUE",
@@ -288,7 +444,7 @@
       "condition_label": "新品/中古（月次相場）",
       "condition_rank": null,
       "source_url": "https://premiervalue.jp/rolex/daytona/ref_116500LN/",
-      "observed_at": "2026-12-27T01:45:49.398701+00:00"
+      "observed_at": "2026-12-27T11:17:43.996442+00:00"
     },
     {
       "source": "PREMIER VALUE",
@@ -301,7 +457,7 @@
       "condition_label": "新品/中古（月次相場）",
       "condition_rank": null,
       "source_url": "https://premiervalue.jp/rolex/submariner/ref_126610LN/",
-      "observed_at": "2026-12-27T01:45:52.739584+00:00"
+      "observed_at": "2026-12-27T11:17:47.314754+00:00"
     },
     {
       "source": "PREMIER VALUE",
@@ -314,7 +470,7 @@
       "condition_label": "新品/中古（月次相場）",
       "condition_rank": null,
       "source_url": "https://premiervalue.jp/rolex/submariner/ref_126610LV/",
-      "observed_at": "2026-12-27T01:45:55.973070+00:00"
+      "observed_at": "2026-12-27T11:17:50.956934+00:00"
     },
     {
       "source": "PREMIER VALUE",
@@ -327,7 +483,7 @@
       "condition_label": "新品/中古（月次相場）",
       "condition_rank": null,
       "source_url": "https://premiervalue.jp/rolex/submariner/ref_124060/",
-      "observed_at": "2026-12-27T01:45:58.075063+00:00"
+      "observed_at": "2026-12-27T11:17:52.964621+00:00"
     },
     {
       "source": "PREMIER VALUE",
@@ -340,7 +496,7 @@
       "condition_label": "新品/中古（月次相場）",
       "condition_rank": null,
       "source_url": "https://premiervalue.jp/rolex/datejust/ref_126334/",
-      "observed_at": "2026-12-27T01:46:02.653774+00:00"
+      "observed_at": "2026-12-27T11:17:57.359718+00:00"
     }
   ],
   "jp_source_summary": {
@@ -349,6 +505,7 @@
     "大黒屋": 2,
     "RASIN": 11,
     "なんぼや": 4,
+    "ブラリバ": 12,
     "PREMIER VALUE": 6
   },
   "errors": [
@@ -360,7 +517,7 @@
     "security_verification": false,
     "throttled": false,
     "renewed": false,
-    "checked_at": "2026-12-27T01:46:19.763059+00:00"
+    "checked_at": "2026-12-27T11:18:10.015362+00:00"
   },
   "goofish_scan": {
     "strategy": "board_refs_only",
@@ -440,7 +597,7 @@
     "require_ref_in_title": true,
     "exclude_collection_floor_price": true,
     "send_status": "draft_only_until_channel_connected",
-    "generated_at": "2026-12-27T01:46:20.465305+00:00",
+    "generated_at": "2026-12-27T11:18:10.847573+00:00",
     "fx_jpy_to_cny": 0.041303
   }
 }
